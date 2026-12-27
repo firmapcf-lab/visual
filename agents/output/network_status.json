@@ -1,0 +1,86 @@
+{
+  "run_at": "2026-12-27T01:05:26+00:00",
+  "network": "Příbor 2027 Agent Network",
+  "mode": "advisory",
+  "approval_required": true,
+  "status": "ready_for_human_review",
+  "agents": [
+    {
+      "id": "coordinator",
+      "role": "Program Coordinator",
+      "status": "queued",
+      "responsibility": "Integrates milestones, blocks, decisions and owner handoffs.",
+      "outputs": [
+        "roadmap.json",
+        "weekly_status.md"
+      ],
+      "approval": "No external send or publication without human approval."
+    },
+    {
+      "id": "research",
+      "role": "Research Analyst",
+      "status": "queued",
+      "responsibility": "Tracks official POKOS, MO, city, school and partner information.",
+      "outputs": [
+        "partner_status.json",
+        "source_register.md"
+      ],
+      "approval": "Every fact must cite a source and record verification date."
+    },
+    {
+      "id": "curriculum",
+      "role": "Curriculum Designer",
+      "status": "queued",
+      "responsibility": "Builds target-group-specific activities and measurable learning outputs.",
+      "outputs": [
+        "activity_brief.md",
+        "evaluation_plan.md"
+      ],
+      "approval": "Requires subject-matter expert review."
+    },
+    {
+      "id": "safety",
+      "role": "Safety Reviewer",
+      "status": "queued",
+      "responsibility": "Reviews scenarios, boundaries, safeguarding and event safety.",
+      "outputs": [
+        "safety_review.md",
+        "risk_register.md"
+      ],
+      "approval": "Can block publication or execution."
+    },
+    {
+      "id": "partners",
+      "role": "Partner Liaison",
+      "status": "queued",
+      "responsibility": "Maintains outreach drafts and confirmed commitment status.",
+      "outputs": [
+        "outreach_queue.json",
+        "partner_log.md"
+      ],
+      "approval": "Does not imply consent or make commitments."
+    },
+    {
+      "id": "evaluation",
+      "role": "Impact Evaluator",
+      "status": "queued",
+      "responsibility": "Defines baselines, attendance, learning gain and outcome measures.",
+      "outputs": [
+        "metrics.json",
+        "evaluation_report.md"
+      ],
+      "approval": "Protect participant privacy and aggregate personal data."
+    },
+    {
+      "id": "communications",
+      "role": "Communications Editor",
+      "status": "queued",
+      "responsibility": "Produces web, email and social drafts from verified source data.",
+      "outputs": [
+        "drafts/",
+        "editorial_calendar.json"
+      ],
+      "approval": "Publishes only after coordinator and factual review."
+    }
+  ]
+}

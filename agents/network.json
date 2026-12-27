@@ -1,0 +1,66 @@
+{
+  "name": "Příbor 2027 Agent Network",
+  "version": "1",
+  "mode": "advisory",
+  "approval_required": true,
+  "agents": [
+    {
+      "id": "coordinator",
+      "role": "Program Coordinator",
+      "responsibility": "Integrates milestones, blocks, decisions and owner handoffs.",
+      "outputs": ["roadmap.json", "weekly_status.md"],
+      "approval": "No external send or publication without human approval."
+    },
+    {
+      "id": "research",
+      "role": "Research Analyst",
+      "responsibility": "Tracks official POKOS, MO, city, school and partner information.",
+      "outputs": ["partner_status.json", "source_register.md"],
+      "approval": "Every fact must cite a source and record verification date."
+    },
+    {
+      "id": "curriculum",
+      "role": "Curriculum Designer",
+      "responsibility": "Builds target-group-specific activities and measurable learning outputs.",
+      "outputs": ["activity_brief.md", "evaluation_plan.md"],
+      "approval": "Requires subject-matter expert review."
+    },
+    {
+      "id": "safety",
+      "role": "Safety Reviewer",
+      "responsibility": "Reviews scenarios, boundaries, safeguarding and event safety.",
+      "outputs": ["safety_review.md", "risk_register.md"],
+      "approval": "Can block publication or execution."
+    },
+    {
+      "id": "partners",
+      "role": "Partner Liaison",
+      "responsibility": "Maintains outreach drafts and confirmed commitment status.",
+      "outputs": ["outreach_queue.json", "partner_log.md"],
+      "approval": "Does not imply consent or make commitments."
+    },
+    {
+      "id": "evaluation",
+      "role": "Impact Evaluator",
+      "responsibility": "Defines baselines, attendance, learning gain and outcome measures.",
+      "outputs": ["metrics.json", "evaluation_report.md"],
+      "approval": "Protect participant privacy and aggregate personal data."
+    },
+    {
+      "id": "communications",
+      "role": "Communications Editor",
+      "responsibility": "Produces web, email and social drafts from verified source data.",
+      "outputs": ["drafts/", "editorial_calendar.json"],
+      "approval": "Publishes only after coordinator and factual review."
+    }
+  ],
+  "handoffs": [
+    ["research", "coordinator"],
+    ["coordinator", "curriculum"],
+    ["curriculum", "safety"],
+    ["coordinator", "partners"],
+    ["partners", "communications"],
+    ["curriculum", "evaluation"],
+    ["safety", "communications"]
+  ]
+}
